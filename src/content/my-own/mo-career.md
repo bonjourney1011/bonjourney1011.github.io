@@ -7,7 +7,7 @@ started: '12/2026'
 url: https://mocareer.mobeautyanalyst.com/
 screenshot: /images/what-i-build/mo-career.webp
 stack: [Astro, React, TypeScript, Exa search, Docker, Caddy, Cloudflare Tunnel]
-order: 3
+order: 1
 why:
   question: Why did I build it?
   answer: Students in grades 10–12 often choose a major from one cut-off score and a rumour about the job. I wanted one place where they can try the work first, then compare programmes with scores that link back to the official notice.

@@ -7,7 +7,7 @@ started: '11/2026'
 url: https://claude-guide-book.mobeautyanalyst.com/en/
 screenshot: /images/what-i-build/anthropic-exam-guide-book.webp
 stack: [Python, Static HTML, Docker, Caddy, Cloudflare Tunnel]
-order: 1
+order: 3
 why:
   question: Why did I build it?
   answer: Learners preparing for the Claude certification exams needed one place to study, in Vietnamese or in English, without signing up for anything.
